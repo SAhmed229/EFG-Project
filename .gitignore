@@ -1,0 +1,11 @@
+bin/
+obj/
+logs/
+*.db
+*.user
+*.suo
+.vs/
+.idea/
+*.swp
+appsettings.Development.json
+appsettings.json

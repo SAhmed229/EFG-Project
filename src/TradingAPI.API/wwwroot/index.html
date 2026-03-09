@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Trading Dashboard</title>
+    <link rel="stylesheet" href="/css/styles.css">
+</head>
+<body>
+    <header>
+        <h1>Trading Dashboard</h1>
+        <span id="status" class="status">Connecting...</span>
+    </header>
+
+    <main>
+        <section id="stocks-section">
+            <h2>Stocks</h2>
+            <table id="stocks-table">
+                <thead>
+                    <tr>
+                        <th>Symbol</th>
+                        <th>Name</th>
+                        <th>Price</th>
+                        <th>Day High</th>
+                        <th>Day Low</th>
+                        <th>Volume</th>
+                    </tr>
+                </thead>
+                <tbody></tbody>
+            </table>
+        </section>
+
+        <section id="order-section">
+            <h2>Place Order</h2>
+            <form id="order-form">
+                <div class="form-row">
+                    <label for="symbol">Symbol</label>
+                    <select id="symbol" required></select>
+                </div>
+                <div class="form-row">
+                    <label for="side">Side</label>
+                    <select id="side" required>
+                        <option value="1">Buy</option>
+                        <option value="0">Sell</option>
+                    </select>
+                </div>
+                <div class="form-row">
+                    <label for="type">Type</label>
+                    <select id="type" required>
+                        <option value="1">Limit</option>
+                        <option value="0">Market</option>
+                    </select>
+                </div>
+                <div class="form-row">
+                    <label for="price">Price</label>
+                    <input type="number" id="price" step="0.01" min="0.01" required>
+                </div>
+                <div class="form-row">
+                    <label for="quantity">Quantity</label>
+                    <input type="number" id="quantity" min="1" value="1" required>
+                </div>
+                <button type="submit" id="submit-btn">Place Order</button>
+            </form>
+            <div id="order-message" class="message" hidden></div>
+        </section>
+
+        <section id="orders-section">
+            <h2>Orders</h2>
+            <table id="orders-table">
+                <thead>
+                    <tr>
+                        <th>ID</th>
+                        <th>Symbol</th>
+                        <th>Side</th>
+                        <th>Type</th>
+                        <th>Price</th>
+                        <th>Qty</th>
+                        <th>Filled</th>
+                        <th>Status</th>
+                        <th>Created</th>
+                        <th>Actions</th>
+                    </tr>
+                </thead>
+                <tbody></tbody>
+            </table>
+        </section>
+
+        <section id="trades-section">
+            <h2>Recent Trades</h2>
+            <table id="trades-table">
+                <thead>
+                    <tr>
+                        <th>ID</th>
+                        <th>Order</th>
+                        <th>Symbol</th>
+                        <th>Price</th>
+                        <th>Qty</th>
+                        <th>Total</th>
+                        <th>Executed</th>
+                    </tr>
+                </thead>
+                <tbody></tbody>
+            </table>
+        </section>
+    </main>
+
+    <script src="/js/api.js"></script>
+    <script src="/js/app.js"></script>
+</body>
+</html>

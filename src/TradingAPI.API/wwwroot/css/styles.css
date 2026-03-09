@@ -1,0 +1,205 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    background: #f6f8fa;
+    color: #1f2328;
+    line-height: 1.5;
+}
+
+header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 1rem 2rem;
+    background: #ffffff;
+    border-bottom: 1px solid #d1d9e0;
+}
+
+header h1 {
+    font-size: 1.25rem;
+    color: #1f2328;
+}
+
+.status {
+    font-size: 0.8rem;
+    padding: 0.25rem 0.75rem;
+    border-radius: 12px;
+    background: #e8ecf0;
+    color: #656d76;
+}
+
+.status.connected {
+    background: #ddf4ff;
+    color: #0969da;
+}
+
+main {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 1.5rem;
+    display: grid;
+    gap: 1.5rem;
+}
+
+section {
+    background: #ffffff;
+    border: 1px solid #d1d9e0;
+    border-radius: 6px;
+    padding: 1.25rem;
+}
+
+h2 {
+    font-size: 1rem;
+    color: #1f2328;
+    margin-bottom: 1rem;
+    padding-bottom: 0.5rem;
+    border-bottom: 1px solid #e8ecf0;
+}
+
+/* Tables */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 0.85rem;
+}
+
+thead th {
+    text-align: left;
+    padding: 0.5rem 0.75rem;
+    color: #656d76;
+    font-weight: 600;
+    text-transform: uppercase;
+    font-size: 0.75rem;
+    letter-spacing: 0.05em;
+    border-bottom: 1px solid #e8ecf0;
+}
+
+tbody td {
+    padding: 0.5rem 0.75rem;
+    border-bottom: 1px solid #e8ecf0;
+}
+
+tbody tr:hover {
+    background: #f6f8fa;
+}
+
+/* Buy/Sell colors */
+.buy { color: #1a7f37; }
+.sell { color: #cf222e; }
+.cancelled { color: #656d76; }
+.filled { color: #1a7f37; }
+.pending, .open { color: #9a6700; }
+
+/* Order form */
+#order-section {
+    max-width: 400px;
+}
+
+#order-form {
+    display: grid;
+    gap: 0.75rem;
+}
+
+.form-row {
+    display: grid;
+    grid-template-columns: 80px 1fr;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.form-row label {
+    font-size: 0.85rem;
+    color: #656d76;
+}
+
+select, input[type="number"] {
+    background: #ffffff;
+    color: #1f2328;
+    border: 1px solid #d1d9e0;
+    border-radius: 4px;
+    padding: 0.4rem 0.5rem;
+    font-size: 0.85rem;
+}
+
+select:focus, input:focus {
+    outline: none;
+    border-color: #0969da;
+    box-shadow: 0 0 0 3px rgba(9, 105, 218, 0.15);
+}
+
+button[type="submit"] {
+    margin-top: 0.5rem;
+    padding: 0.5rem 1rem;
+    background: #1a7f37;
+    color: #fff;
+    border: none;
+    border-radius: 4px;
+    font-size: 0.85rem;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+button[type="submit"]:hover {
+    background: #168030;
+}
+
+button[type="submit"]:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+/* Cancel button */
+.btn-cancel {
+    padding: 0.2rem 0.5rem;
+    background: transparent;
+    color: #cf222e;
+    border: 1px solid #cf222e;
+    border-radius: 4px;
+    font-size: 0.75rem;
+    cursor: pointer;
+}
+
+.btn-cancel:hover {
+    background: #cf222e10;
+}
+
+/* Messages */
+.message {
+    margin-top: 0.75rem;
+    padding: 0.5rem 0.75rem;
+    border-radius: 4px;
+    font-size: 0.85rem;
+}
+
+.message.success {
+    background: #dafbe1;
+    color: #1a7f37;
+    border: 1px solid #aceebb;
+}
+
+.message.error {
+    background: #ffebe9;
+    color: #cf222e;
+    border: 1px solid #ffcecb;
+}
+
+/* Empty state */
+.empty-row td {
+    text-align: center;
+    color: #8c959f;
+    padding: 1.5rem;
+    font-style: italic;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    main { padding: 1rem; }
+    header { padding: 1rem; }
+    table { font-size: 0.8rem; }
+    thead th, tbody td { padding: 0.4rem; }
+}
