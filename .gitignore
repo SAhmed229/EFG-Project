@@ -9,3 +9,4 @@ logs/
 *.swp
 appsettings.Development.json
 appsettings.json
+.env
